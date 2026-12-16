@@ -1,5 +1,5 @@
 // Bump this release ID whenever any app files change.
-const VERSION = '0.4.0';
+const VERSION = '0.5.0';
 const PREFIX = 'hebrew-phonics:' + self.registration.scope + ':';
 const CACHE = PREFIX + VERSION;
 const ASSETS = ['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
